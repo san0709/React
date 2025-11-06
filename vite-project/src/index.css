@@ -4,6 +4,11 @@
   padding: 0;
 }
 
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #E1EBEE;
+}
+
 #root {
   display: flex;
   flex-wrap: wrap;
@@ -14,25 +19,32 @@
 }
 
 .container {
-  background-color: pink;
+  background-color: #004170;
+  min-height: 400px;
   width: 350px;
   max-width: 100%;
   text-align: center;
   border-radius: 5px;
   position: relative;
   padding: 12px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
 }
 
 .status {
-  background: green;
+  background-color: orange;
   position: absolute;
   padding: 3px 8px;
   border-radius: 2px;
-  color: white;
+  color: black;
+  font-weight: 600;
   top: 30px;
   left: 30px;
   font-size: 14px;
 
+}
+
+.status.online {
+  background: #39FF14;
 }
 
 .img {
@@ -41,12 +53,21 @@
   padding: 3px;
 }
 
-h3 {
-  margin: 4px 0;
+h3,
+h6 {
+  margin: 5px 0;
+  color: white;
+  padding: 2px;
+}
+
+h6 {
+  text-align: left;
+  text-transform: uppercase;
 }
 
 p {
-  margin: 4px 0;
+  margin: 5px 0;
+  color: white;
 }
 
 .btn {
@@ -56,13 +77,30 @@ p {
 }
 
 button {
-  padding: 6px 12px;
+  padding: 6px 14px;
   border: none;
   color: white;
-  background-color: blue;
+  font-weight: 900px;
+  background-color: #1877F2;
+  border-radius: 2px;
+  margin: 10px 0;
 }
 
 .btn-outline {
   background-color: transparent;
-  border: 1px solid blue;
+  border: 2px solid #1877F2;
+}
+
+.list {
+  color: white;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+li {
+  border: 1px solid white;
+  font-size: small;
+  padding: 4px 6px;
 }
